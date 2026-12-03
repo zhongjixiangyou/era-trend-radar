@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-11-25T22:29:43+08:00",
   "firstReportedAt": "2026-11-25T22:29:43+08:00",
-  "collectedAt": "2026-11-25T21:00:29+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-25T21:00:29+00:00",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
     "note": "原文可达，标题片段「afamiliarira」在页面中出现",
     "checks": [
       {

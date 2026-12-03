@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-11-30T01:06:00+08:00",
   "firstReportedAt": "2026-11-30T01:06:00+08:00",
-  "collectedAt": "2026-11-29T19:54:03+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-29T19:54:03+00:00",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
     "note": "原文可达，标题片段「techcrunchmo」在页面中出现",
     "checks": [
       {

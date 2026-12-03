@@ -11,7 +11,7 @@
   "region": "日本",
   "occurredAt": "2026-11-24T07:50:00+08:00",
   "firstReportedAt": "2026-11-24T07:50:00+08:00",
-  "collectedAt": "2026-11-24T07:44:53+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-24T07:44:53+00:00",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
     "note": "原文可达，标题片段「statisticson」在页面中出现",
     "checks": [
       {

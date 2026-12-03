@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-11-30T13:01:06+08:00",
   "firstReportedAt": "2026-11-30T13:01:06+08:00",
-  "collectedAt": "2026-11-30T05:24:31+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
@@ -47,13 +47,13 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-30T05:24:31+00:00",
-    "note": "取原文失败：HTTPError",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
+    "note": "取原文失败：TimeoutError",
     "checks": [
       {
         "kind": "source_text",
         "result": "unknown",
-        "evidence": "取原文失败：HTTPError"
+        "evidence": "取原文失败：TimeoutError"
       }
     ]
   },

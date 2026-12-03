@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-11-29T17:38:16+08:00",
   "firstReportedAt": "2026-11-29T17:38:16+08:00",
-  "collectedAt": "2026-11-29T19:54:03+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
@@ -45,19 +45,19 @@
   },
   "evidenceGrade": "single_primary",
   "verification": {
-    "status": "passed",
+    "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-29T19:54:03+00:00",
-    "note": "原文可达，标题片段「spaniardsvot」在页面中出现",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
+    "note": "取原文失败：URLError",
     "checks": [
       {
         "kind": "source_text",
-        "result": "pass",
-        "evidence": "原文可达，标题片段「spaniardsvot」在页面中出现"
+        "result": "unknown",
+        "evidence": "取原文失败：URLError"
       }
     ]
   },
-  "status": "published",
+  "status": "pending",
   "trendLinks": [
     {
       "trendId": "tr_ai-power-constraint",

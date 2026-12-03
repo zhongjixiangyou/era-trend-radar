@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-11-28T19:32:37+08:00",
   "firstReportedAt": "2026-11-28T19:32:37+08:00",
-  "collectedAt": "2026-11-28T19:30:37+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
@@ -45,19 +45,19 @@
   },
   "evidenceGrade": "single_primary",
   "verification": {
-    "status": "passed",
+    "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-28T19:30:37+00:00",
-    "note": "原文可达，标题片段「anexplosiona」在页面中出现",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
+    "note": "取原文失败：TimeoutError",
     "checks": [
       {
         "kind": "source_text",
-        "result": "pass",
-        "evidence": "原文可达，标题片段「anexplosiona」在页面中出现"
+        "result": "unknown",
+        "evidence": "取原文失败：TimeoutError"
       }
     ]
   },
-  "status": "published",
+  "status": "pending",
   "trendLinks": [
     {
       "trendId": "tr_ai-power-constraint",

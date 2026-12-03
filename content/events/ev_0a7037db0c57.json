@@ -11,7 +11,7 @@
   "region": "欧洲",
   "occurredAt": "2026-11-28T16:00:00+08:00",
   "firstReportedAt": "2026-11-28T16:00:00+08:00",
-  "collectedAt": "2026-11-28T19:30:37+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
@@ -47,13 +47,13 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-28T19:30:37+00:00",
-    "note": "原文可达但未匹配到标题片段「borisvujiint」",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
+    "note": "取原文失败：URLError",
     "checks": [
       {
         "kind": "source_text",
         "result": "unknown",
-        "evidence": "原文可达但未匹配到标题片段「borisvujiint」"
+        "evidence": "取原文失败：URLError"
       }
     ]
   },

@@ -11,7 +11,7 @@
   "region": "日本",
   "occurredAt": "2026-11-26T09:00:00+08:00",
   "firstReportedAt": "2026-11-26T09:00:00+08:00",
-  "collectedAt": "2026-11-26T06:09:20+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm",
@@ -45,19 +45,19 @@
   },
   "evidenceGrade": "single_primary",
   "verification": {
-    "status": "passed",
+    "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-26T06:09:20+00:00",
-    "note": "原文可达，标题片段「speechbyboar」在页面中出现",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
+    "note": "取原文失败：TimeoutError",
     "checks": [
       {
         "kind": "source_text",
-        "result": "pass",
-        "evidence": "原文可达，标题片段「speechbyboar」在页面中出现"
+        "result": "unknown",
+        "evidence": "取原文失败：TimeoutError"
       }
     ]
   },
-  "status": "published",
+  "status": "pending",
   "trendLinks": [],
   "revisions": [],
   "forecastRefs": [],

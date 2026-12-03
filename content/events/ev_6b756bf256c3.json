@@ -11,7 +11,7 @@
   "region": "美国",
   "occurredAt": "2026-11-27T22:22:00+08:00",
   "firstReportedAt": "2026-11-27T22:22:00+08:00",
-  "collectedAt": "2026-11-27T20:39:00+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-27T20:39:00+00:00",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
     "note": "原文可达，标题片段「nasasng25mis」在页面中出现",
     "checks": [
       {

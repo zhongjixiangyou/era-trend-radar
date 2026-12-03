@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-11-29T23:04:15+08:00",
   "firstReportedAt": "2026-11-29T23:04:15+08:00",
-  "collectedAt": "2026-11-29T19:54:03+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
@@ -45,19 +45,19 @@
   },
   "evidenceGrade": "single_primary",
   "verification": {
-    "status": "passed",
+    "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-29T19:54:03+00:00",
-    "note": "原文可达，标题片段「thebestgadge」在页面中出现",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
+    "note": "取原文失败：URLError",
     "checks": [
       {
         "kind": "source_text",
-        "result": "pass",
-        "evidence": "原文可达，标题片段「thebestgadge」在页面中出现"
+        "result": "unknown",
+        "evidence": "取原文失败：URLError"
       }
     ]
   },
-  "status": "published",
+  "status": "pending",
   "trendLinks": [
     {
       "trendId": "tr_cn-industrial-margin-repair",

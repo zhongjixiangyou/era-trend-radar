@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-11-29T04:45:00+08:00",
   "firstReportedAt": "2026-11-29T04:45:00+08:00",
-  "collectedAt": "2026-11-29T04:49:54+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-29T04:49:54+00:00",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
     "note": "原文可达，标题片段「anthropicden」在页面中出现",
     "checks": [
       {

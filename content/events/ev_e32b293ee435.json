@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-11-27T02:00:29+08:00",
   "firstReportedAt": "2026-11-27T02:00:29+08:00",
-  "collectedAt": "2026-11-26T20:53:34+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-26T20:53:34+00:00",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
     "note": "原文可达，标题片段「fordunveilst」在页面中出现",
     "checks": [
       {

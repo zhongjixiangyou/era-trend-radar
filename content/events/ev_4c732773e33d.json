@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-11-30T07:19:35+08:00",
   "firstReportedAt": "2026-11-30T07:19:35+08:00",
-  "collectedAt": "2026-11-30T05:24:31+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
@@ -45,19 +45,19 @@
   },
   "evidenceGrade": "single_primary",
   "verification": {
-    "status": "passed",
+    "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-30T05:24:31+00:00",
-    "note": "原文可达，标题片段「northkoreanb」在页面中出现",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
+    "note": "原文可达但未匹配到标题片段「northkoreanb」",
     "checks": [
       {
         "kind": "source_text",
-        "result": "pass",
-        "evidence": "原文可达，标题片段「northkoreanb」在页面中出现"
+        "result": "unknown",
+        "evidence": "原文可达但未匹配到标题片段「northkoreanb」"
       }
     ]
   },
-  "status": "published",
+  "status": "pending",
   "trendLinks": [
     {
       "trendId": "tr_cn-demand-rebalancing",

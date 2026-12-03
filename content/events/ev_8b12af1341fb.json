@@ -2,16 +2,16 @@
   "id": "ev_8b12af1341fb",
   "dedupeKey": "ev:38aea96b8706",
   "title": "Why Spain's election is so important",
-  "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+  "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
   "facts": [
-    "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power."
+    "Millions of Spaniards have voted in an election that could see the far-right return to power."
   ],
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
   "occurredAt": "2026-11-29T16:41:47+08:00",
   "firstReportedAt": "2026-11-29T16:41:47+08:00",
-  "collectedAt": "2026-11-29T19:54:03+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-29T19:54:03+00:00",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
     "note": "原文可达，标题片段「whyspainsele」在页面中出现",
     "checks": [
       {

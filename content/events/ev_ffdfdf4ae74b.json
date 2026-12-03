@@ -11,7 +11,7 @@
   "region": "日本",
   "occurredAt": "2026-11-25T09:00:00+08:00",
   "firstReportedAt": "2026-11-25T09:00:00+08:00",
-  "collectedAt": "2026-11-25T06:17:34+00:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-25T06:17:34+00:00",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
     "note": "原文可达，标题片段「bankofjapana」在页面中出现",
     "checks": [
       {

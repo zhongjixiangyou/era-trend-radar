@@ -1,7 +1,7 @@
 {
   "id": "ev_f5a2c2c979d3",
   "dedupeKey": "ev:b34a3319dd87",
-  "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+  "title": "Spain's far right eyeing role in power for first time in 51 years",
   "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition",
   "facts": [
     "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition"
@@ -9,15 +9,15 @@
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
-  "occurredAt": "2026-11-30T10:40:09+08:00",
-  "firstReportedAt": "2026-11-30T10:40:09+08:00",
-  "collectedAt": "2026-11-30T05:24:31+00:00",
+  "occurredAt": "2026-11-30T14:03:19+08:00",
+  "firstReportedAt": "2026-11-30T14:03:19+08:00",
+  "collectedAt": "2026-12-03T21:35:14+08:00",
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-      "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
       "publisher": "BBC World",
-      "publishedAt": "2026-11-30T10:40:09+08:00",
+      "publishedAt": "2026-11-30T14:03:19+08:00",
       "type": "primary"
     }
   ],
@@ -47,13 +47,13 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-11-30T05:24:31+00:00",
-    "note": "原文可达，标题片段「watchspainsf」在页面中出现",
+    "checkedAt": "2026-12-03T21:35:14+08:00",
+    "note": "原文可达，标题片段「spainsfarrig」在页面中出现",
     "checks": [
       {
         "kind": "source_text",
         "result": "pass",
-        "evidence": "原文可达，标题片段「watchspainsf」在页面中出现"
+        "evidence": "原文可达，标题片段「spainsfarrig」在页面中出现"
       }
     ]
   },
@@ -72,7 +72,7 @@
   },
   "scoreHistory": [
     {
-      "at": "2026-11-30T10:40:09+08:00",
+      "at": "2026-11-30T14:03:19+08:00",
       "by": "rule/v1",
       "note": "规则评分初值（未人工复核）",
       "scores": {
