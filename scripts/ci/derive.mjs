@@ -22,7 +22,9 @@ if (MODE !== 'public' && MODE !== 'preview') {
   process.exit(2);
 }
 
-rmSync('.era-tmp', { recursive: true, force: true });
+// Node 25 下 .era-tmp 里若有 Finder 写的 .DS_Store，rmSync 会抛 ENOTEMPTY；
+// 用 maxRetries 让 Node 自己重试这类瞬时占用，避免整次构建白跑（2026-12-07 实测踩到）。
+rmSync('.era-tmp', { recursive: true, force: true, maxRetries: 10, retryDelay: 150 });
 mkdirSync('.era-tmp/v1', { recursive: true });
 mkdirSync('.era-tmp/derived', { recursive: true });
 
