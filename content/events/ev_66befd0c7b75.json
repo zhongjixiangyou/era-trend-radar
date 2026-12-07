@@ -1,7 +1,7 @@
 {
   "id": "ev_66befd0c7b75",
   "dedupeKey": "ev:4035c94d2440",
-  "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+  "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
   "summary": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away fr",
   "facts": [
     "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away fr"
@@ -11,11 +11,11 @@
   "region": "全球",
   "occurredAt": "2026-12-04T19:19:33+08:00",
   "firstReportedAt": "2026-12-04T19:19:33+08:00",
-  "collectedAt": "2026-12-04T12:14:49+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-      "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+      "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
       "publisher": "New York Times World",
       "publishedAt": "2026-12-04T19:19:33+08:00",
       "type": "primary"
@@ -47,7 +47,7 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-04T12:14:49+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "取原文失败：HTTPError",
     "checks": [
       {

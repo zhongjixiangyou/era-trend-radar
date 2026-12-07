@@ -11,7 +11,7 @@
   "region": "美国",
   "occurredAt": "2026-12-03T05:20:29+08:00",
   "firstReportedAt": "2026-12-03T05:20:29+08:00",
-  "collectedAt": "2026-12-03T23:00:28+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-03T23:00:28+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「noaaadvances」在页面中出现",
     "checks": [
       {

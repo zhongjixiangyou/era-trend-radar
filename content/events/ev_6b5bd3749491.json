@@ -2,16 +2,16 @@
   "id": "ev_6b5bd3749491",
   "dedupeKey": "ev:9d250f0c64fe",
   "title": "Surfer dies in shark attack in eastern Australia",
-  "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+  "summary": "Police identified the surfer as 22-year-old Phillip Davies.",
   "facts": [
-    "Police identified the surfer as 22-year-old Phillip Davies, local media report."
+    "Police identified the surfer as 22-year-old Phillip Davies."
   ],
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
   "occurredAt": "2026-12-06T21:24:41+08:00",
   "firstReportedAt": "2026-12-06T21:24:41+08:00",
-  "collectedAt": "2026-12-06T19:50:55+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-06T19:50:55+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「surferdiesin」在页面中出现",
     "checks": [
       {

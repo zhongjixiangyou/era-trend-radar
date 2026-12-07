@@ -11,7 +11,7 @@
   "region": "美国",
   "occurredAt": "2026-12-04T13:05:00+08:00",
   "firstReportedAt": "2026-12-04T13:05:00+08:00",
-  "collectedAt": "2026-12-04T12:14:49+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-04T12:14:49+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「apod2026dece」在页面中出现",
     "checks": [
       {

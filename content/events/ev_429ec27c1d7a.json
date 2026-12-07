@@ -9,15 +9,15 @@
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
-  "occurredAt": "2026-12-03T21:15:00+08:00",
-  "firstReportedAt": "2026-12-03T21:15:00+08:00",
-  "collectedAt": "2026-12-03T14:25:52+00:00",
+  "occurredAt": "2026-12-07T00:45:00+08:00",
+  "firstReportedAt": "2026-12-07T00:45:00+08:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
       "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
       "publisher": "MarketWatch",
-      "publishedAt": "2026-12-03T21:15:00+08:00",
+      "publishedAt": "2026-12-07T00:45:00+08:00",
       "type": "primary"
     }
   ],
@@ -47,7 +47,7 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-03T14:25:52+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "取原文失败：HTTPError",
     "checks": [
       {
@@ -72,7 +72,7 @@
   },
   "scoreHistory": [
     {
-      "at": "2026-12-03T21:15:00+08:00",
+      "at": "2026-12-07T00:45:00+08:00",
       "by": "rule/v1",
       "note": "规则评分初值（未人工复核）",
       "scores": {

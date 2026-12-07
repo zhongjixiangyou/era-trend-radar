@@ -59,10 +59,18 @@
   },
   "status": "published",
   "trendLinks": [],
-  "revisions": [],
+  "revisions": [
+    {
+      "at": "2026-12-07T00:32:48+00:00",
+      "by": "weekly-bot",
+      "note": "补标 retro.isRetro=true（collectedAt 晚于 firstReportedAt 30+ 天，属回溯补录），仅修正标注不动判断与评分"
+    }
+  ],
   "forecastRefs": [],
   "retro": {
-    "isRetro": false
+    "isRetro": true,
+    "asOf": "2026-11-16T21:37:24+00:00",
+    "note": "回溯研究：事件发生于 2026-09-30，本机 2026-11-16 才采集到，非当时即时记录。"
   },
   "scoreHistory": [
     {

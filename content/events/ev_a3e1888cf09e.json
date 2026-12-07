@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-04T22:29:53+08:00",
   "firstReportedAt": "2026-12-04T22:29:53+08:00",
-  "collectedAt": "2026-12-04T20:16:11+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-04T20:16:11+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「noamazondidn」在页面中出现",
     "checks": [
       {

@@ -2,16 +2,16 @@
   "id": "ev_e37e6222c906",
   "dedupeKey": "ev:e62fb43ae96e",
   "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-  "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual pol",
+  "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
   "facts": [
-    "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual pol"
+    "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event."
   ],
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
   "occurredAt": "2026-12-07T01:18:09+08:00",
   "firstReportedAt": "2026-12-07T01:18:09+08:00",
-  "collectedAt": "2026-12-06T19:50:55+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-06T19:50:55+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「frenchpresid」在页面中出现",
     "checks": [
       {
@@ -58,7 +58,13 @@
     ]
   },
   "status": "published",
-  "trendLinks": [],
+  "trendLinks": [
+    {
+      "trendId": "tr_cn-nev-demand-shift",
+      "direction": "support",
+      "reason": "关键词命中：EV（规则关联，非人工判定）"
+    }
+  ],
   "revisions": [],
   "forecastRefs": [],
   "retro": {

@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-05T06:22:13+08:00",
   "firstReportedAt": "2026-12-05T06:22:13+08:00",
-  "collectedAt": "2026-12-05T05:26:22+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-05T05:26:22+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「yoisbacktore」在页面中出现",
     "checks": [
       {

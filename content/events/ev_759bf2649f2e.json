@@ -1,7 +1,7 @@
 {
   "id": "ev_759bf2649f2e",
   "dedupeKey": "ev:aca18c82d4e5",
-  "title": "Hezbollah says it is launching political movement to defend its existence",
+  "title": "Hezbollah says it is launching political campaign to defend its existence",
   "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Leban",
   "facts": [
     "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Leban"
@@ -11,11 +11,11 @@
   "region": "全球",
   "occurredAt": "2026-12-06T02:55:01+08:00",
   "firstReportedAt": "2026-12-06T02:55:01+08:00",
-  "collectedAt": "2026-12-05T19:50:53+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "publisher": "BBC World",
       "publishedAt": "2026-12-06T02:55:01+08:00",
       "type": "primary"
@@ -24,15 +24,15 @@
   "scores": {
     "structural": 18,
     "scope": 16,
-    "signal": 8,
+    "signal": 11,
     "delta": 5,
     "timeliness": 4,
     "crossDomain": 3,
-    "total": 54,
+    "total": 57,
     "rationale": {
       "structural": "全球宏观类事件，按类别基线给分",
       "scope": "影响范围按地区口径（全球）",
-      "signal": "命中 0 个信号词",
+      "signal": "命中 1 个信号词：AI",
       "delta": "命中 0 个变化词",
       "timeliness": "距采集约 30 天",
       "crossDomain": "单一类别为主"
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-05T19:50:53+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「hezbollahsay」在页面中出现",
     "checks": [
       {
@@ -58,7 +58,13 @@
     ]
   },
   "status": "published",
-  "trendLinks": [],
+  "trendLinks": [
+    {
+      "trendId": "tr_ai-power-constraint",
+      "direction": "support",
+      "reason": "关键词命中：AI（规则关联，非人工判定）"
+    }
+  ],
   "revisions": [],
   "forecastRefs": [],
   "retro": {
@@ -72,11 +78,11 @@
       "scores": {
         "structural": 18,
         "scope": 16,
-        "signal": 8,
+        "signal": 11,
         "delta": 5,
         "timeliness": 4,
         "crossDomain": 3,
-        "total": 54
+        "total": 57
       }
     }
   ],

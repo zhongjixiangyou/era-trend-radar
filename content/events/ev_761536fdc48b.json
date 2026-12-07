@@ -11,7 +11,7 @@
   "region": "美国",
   "occurredAt": "2026-12-05T08:20:06+08:00",
   "firstReportedAt": "2026-12-05T08:20:06+08:00",
-  "collectedAt": "2026-12-05T05:26:22+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-05T05:26:22+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「sols50915096」在页面中出现",
     "checks": [
       {

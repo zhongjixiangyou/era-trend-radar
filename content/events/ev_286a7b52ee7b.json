@@ -1,38 +1,38 @@
 {
   "id": "ev_286a7b52ee7b",
   "dedupeKey": "ev:90e2fbec7c1f",
-  "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
-  "summary": "A small plane dropped papers over the Cuban capital, calling for the fall of the government. The pilot appeared to have",
+  "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+  "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense p",
   "facts": [
-    "A small plane dropped papers over the Cuban capital, calling for the fall of the government. The pilot appeared to have"
+    "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense p"
   ],
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
-  "occurredAt": "2026-12-05T03:17:46+08:00",
-  "firstReportedAt": "2026-12-05T03:17:46+08:00",
-  "collectedAt": "2026-12-04T20:16:11+00:00",
+  "occurredAt": "2026-12-05T08:49:20+08:00",
+  "firstReportedAt": "2026-12-05T08:49:20+08:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
       "publisher": "New York Times World",
-      "publishedAt": "2026-12-05T03:17:46+08:00",
+      "publishedAt": "2026-12-05T08:49:20+08:00",
       "type": "primary"
     }
   ],
   "scores": {
     "structural": 18,
     "scope": 16,
-    "signal": 8,
+    "signal": 11,
     "delta": 5,
     "timeliness": 4,
     "crossDomain": 3,
-    "total": 54,
+    "total": 57,
     "rationale": {
       "structural": "全球宏观类事件，按类别基线给分",
       "scope": "影响范围按地区口径（全球）",
-      "signal": "命中 0 个信号词",
+      "signal": "命中 1 个信号词：AI",
       "delta": "命中 0 个变化词",
       "timeliness": "距采集约 30 天",
       "crossDomain": "单一类别为主"
@@ -47,7 +47,7 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-04T20:16:11+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "取原文失败：HTTPError",
     "checks": [
       {
@@ -58,7 +58,13 @@
     ]
   },
   "status": "pending",
-  "trendLinks": [],
+  "trendLinks": [
+    {
+      "trendId": "tr_ai-power-constraint",
+      "direction": "support",
+      "reason": "关键词命中：AI（规则关联，非人工判定）"
+    }
+  ],
   "revisions": [],
   "forecastRefs": [],
   "retro": {
@@ -66,17 +72,17 @@
   },
   "scoreHistory": [
     {
-      "at": "2026-12-05T03:17:46+08:00",
+      "at": "2026-12-05T08:49:20+08:00",
       "by": "rule/v1",
       "note": "规则评分初值（未人工复核）",
       "scores": {
         "structural": 18,
         "scope": 16,
-        "signal": 8,
+        "signal": 11,
         "delta": 5,
         "timeliness": 4,
         "crossDomain": 3,
-        "total": 54
+        "total": 57
       }
     }
   ],

@@ -11,7 +11,7 @@
   "region": "美国",
   "occurredAt": "2026-12-05T00:21:37+08:00",
   "firstReportedAt": "2026-12-05T00:21:37+08:00",
-  "collectedAt": "2026-12-04T20:16:11+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-04T20:16:11+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「10unusualsig」在页面中出现",
     "checks": [
       {

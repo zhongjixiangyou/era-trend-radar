@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-06T01:00:00+08:00",
   "firstReportedAt": "2026-12-06T01:00:00+08:00",
-  "collectedAt": "2026-12-05T19:50:53+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-05T19:50:53+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「xgimielfinfl」在页面中出现",
     "checks": [
       {

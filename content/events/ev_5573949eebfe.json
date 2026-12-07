@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-06T06:48:43+08:00",
   "firstReportedAt": "2026-12-06T06:48:43+08:00",
-  "collectedAt": "2026-12-06T05:02:02+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-06T05:02:02+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「youngnigeria」在页面中出现",
     "checks": [
       {

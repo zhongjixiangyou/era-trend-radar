@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-05T20:00:00+08:00",
   "firstReportedAt": "2026-12-05T20:00:00+08:00",
-  "collectedAt": "2026-12-05T19:50:53+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-05T19:50:53+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「azimbabweanw」在页面中出现",
     "checks": [
       {

@@ -11,7 +11,7 @@
   "region": "美国",
   "occurredAt": "2026-12-04T23:39:00+08:00",
   "firstReportedAt": "2026-12-04T23:39:00+08:00",
-  "collectedAt": "2026-12-04T20:16:11+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.noaa.gov/news/as-el-nino-menaces-noaa-debuts-ocean-forecast-for-northeast-pacific-ext",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-04T20:16:11+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达但未匹配到标题片段「aselninomena」",
     "checks": [
       {

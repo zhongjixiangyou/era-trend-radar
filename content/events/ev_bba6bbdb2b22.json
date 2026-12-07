@@ -1,23 +1,23 @@
 {
   "id": "ev_bba6bbdb2b22",
   "dedupeKey": "ev:530f5ab0f361",
-  "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-  "summary": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security",
+  "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+  "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were",
   "facts": [
-    "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security"
+    "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were"
   ],
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
-  "occurredAt": "2026-12-05T08:28:51+08:00",
-  "firstReportedAt": "2026-12-05T08:28:51+08:00",
-  "collectedAt": "2026-12-05T05:26:22+00:00",
+  "occurredAt": "2026-12-06T06:08:11+08:00",
+  "firstReportedAt": "2026-12-06T06:08:11+08:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
       "publisher": "New York Times World",
-      "publishedAt": "2026-12-05T08:28:51+08:00",
+      "publishedAt": "2026-12-06T06:08:11+08:00",
       "type": "primary"
     }
   ],
@@ -47,7 +47,7 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-05T05:26:22+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "取原文失败：HTTPError",
     "checks": [
       {
@@ -66,7 +66,7 @@
   },
   "scoreHistory": [
     {
-      "at": "2026-12-05T08:28:51+08:00",
+      "at": "2026-12-06T06:08:11+08:00",
       "by": "rule/v1",
       "note": "规则评分初值（未人工复核）",
       "scores": {

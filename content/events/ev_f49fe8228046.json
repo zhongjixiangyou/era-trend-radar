@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-07T01:32:00+08:00",
   "firstReportedAt": "2026-12-07T01:32:00+08:00",
-  "collectedAt": "2026-12-06T19:50:55+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-06T19:50:55+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "取原文失败：HTTPError",
     "checks": [
       {

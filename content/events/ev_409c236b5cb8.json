@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-05T03:39:23+08:00",
   "firstReportedAt": "2026-12-05T03:39:23+08:00",
-  "collectedAt": "2026-12-04T20:16:11+00:00",
+  "collectedAt": "2026-12-07T08:31:11+08:00",
   "sources": [
     {
       "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-04T20:16:11+00:00",
+    "checkedAt": "2026-12-07T08:31:11+08:00",
     "note": "原文可达，标题片段「trumpbafflin」在页面中出现",
     "checks": [
       {
