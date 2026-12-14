@@ -55,6 +55,21 @@ TREND_RULES = [
 ]
 
 
+def kw_hit(word: str, text: str) -> bool:
+    """关键词命中：ASCII 词按「词边界」匹配，中文按子串匹配。
+
+    背景（2026-12-14 修）：原来一律用 `w.lower() in text`，短英文词会命中半截单词——
+    `AI` 命中 jail/Air/Ukrainian/remains，`EV` 命中 every/event/level/development/review，
+    `war` 命中 warning/award/software，导致趋势关联和评分信号词同时被灌水。
+    ASCII 词要求前后不是字母数字；含空格的多词短语（data center、rate hike）同样适用。
+    """
+    w = (word or '').lower().strip()
+    if not w:
+        return False
+    if w.isascii():
+        return re.search(r'(?<![a-z0-9])' + re.escape(w) + r'(?![a-z0-9])', text) is not None
+    return w in text
+
 def now_iso() -> str:
     """本轮「现在」的 ISO 串；窗口存在时钳到 asOf（同 collect.now，理由见 docs/window-rolling.md §2）。"""
     dtv = datetime.now(timezone.utc).astimezone()
@@ -126,8 +141,8 @@ def score(item: dict) -> dict:
     text = f"{item.get('title','')} {item.get('summary','')}"
     age = days_old(item.get("occurredAt") or now_iso())
     cat = item.get("category", "")
-    hits = [w for w in SIGNAL_WORDS if w.lower() in text.lower()]
-    delta_hits = [w for w in DELTA_WORDS if w.lower() in text.lower()]
+    hits = [w for w in SIGNAL_WORDS if kw_hit(w, text.lower())]
+    delta_hits = [w for w in DELTA_WORDS if kw_hit(w, text.lower())]
 
     structural = 18 if cat in ("全球宏观", "中国", "市场") else 15 if cat == "科技" else 12
     scope = 16 if item.get("region") in ("全球", "中国") else 12
@@ -152,7 +167,7 @@ def score(item: dict) -> dict:
             "timeliness": f"距采集约 {age:.0f} 天",
             "crossDomain": "关键词跨类别命中" if len(hits) >= 4 else "单一类别为主",
         },
-        "scorerVersion": "score/v1.0",
+        "scorerVersion": "score/v1.1",
     }
 
 
@@ -160,7 +175,7 @@ def trend_links(item: dict) -> list[dict]:
     text = f"{item.get('title','')} {item.get('summary','')}".lower()
     out = []
     for tid, words in TREND_RULES:
-        hit = [w for w in words if w.lower() in text]
+        hit = [w for w in words if kw_hit(w, text)]
         if hit:
             out.append({"trendId": tid, "direction": "support", "reason": f"关键词命中：{'、'.join(hit[:3])}（规则关联，非人工判定）"})
         if len(out) >= 2:
