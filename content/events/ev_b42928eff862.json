@@ -11,7 +11,7 @@
   "region": "美国",
   "occurredAt": "2026-12-08T22:00:00+08:00",
   "firstReportedAt": "2026-12-08T22:00:00+08:00",
-  "collectedAt": "2026-12-10T02:21:16+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-10T02:21:16+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "原文可达，标题片段「withoutanyop」在页面中出现",
     "checks": [
       {

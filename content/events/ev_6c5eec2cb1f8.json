@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-12T05:21:37+08:00",
   "firstReportedAt": "2026-12-12T05:21:37+08:00",
-  "collectedAt": "2026-12-12T05:02:41+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-12T05:02:41+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "原文可达，标题片段「vmwarenowreq」在页面中出现",
     "checks": [
       {

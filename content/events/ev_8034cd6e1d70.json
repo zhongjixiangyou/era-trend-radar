@@ -11,7 +11,7 @@
   "region": "欧洲",
   "occurredAt": "2026-12-10T15:00:00+08:00",
   "firstReportedAt": "2026-12-10T15:00:00+08:00",
-  "collectedAt": "2026-12-10T12:17:23+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-10T12:17:23+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "原文可达，标题片段「frankelderso」在页面中出现",
     "checks": [
       {

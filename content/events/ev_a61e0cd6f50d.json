@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-12T00:10:27+08:00",
   "firstReportedAt": "2026-12-12T00:10:27+08:00",
-  "collectedAt": "2026-12-12T05:02:41+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-12T05:02:41+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "原文可达，标题片段「spacexinspir」在页面中出现",
     "checks": [
       {

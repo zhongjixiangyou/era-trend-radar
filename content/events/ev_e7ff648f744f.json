@@ -1,7 +1,7 @@
 {
   "id": "ev_e7ff648f744f",
   "dedupeKey": "ev:cdd37e6f9873",
-  "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+  "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
   "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in",
   "facts": [
     "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in"
@@ -9,15 +9,15 @@
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
-  "occurredAt": "2026-12-12T20:33:50+08:00",
-  "firstReportedAt": "2026-12-12T20:33:50+08:00",
-  "collectedAt": "2026-12-12T13:07:10+00:00",
+  "occurredAt": "2026-12-12T21:56:31+08:00",
+  "firstReportedAt": "2026-12-12T21:56:31+08:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-      "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
       "publisher": "BBC World",
-      "publishedAt": "2026-12-12T20:33:50+08:00",
+      "publishedAt": "2026-12-12T21:56:31+08:00",
       "type": "primary"
     }
   ],
@@ -47,13 +47,13 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-12T13:07:10+00:00",
-    "note": "原文可达，标题片段「excatalansep」在页面中出现",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
+    "note": "原文可达，标题片段「excatalanpre」在页面中出现",
     "checks": [
       {
         "kind": "source_text",
         "result": "pass",
-        "evidence": "原文可达，标题片段「excatalansep」在页面中出现"
+        "evidence": "原文可达，标题片段「excatalanpre」在页面中出现"
       }
     ]
   },
@@ -72,7 +72,7 @@
   },
   "scoreHistory": [
     {
-      "at": "2026-12-12T20:33:50+08:00",
+      "at": "2026-12-12T21:56:31+08:00",
       "by": "rule/v1",
       "note": "规则评分初值（未人工复核）",
       "scores": {

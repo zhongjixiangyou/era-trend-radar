@@ -11,7 +11,7 @@
   "region": "欧洲",
   "occurredAt": "2026-12-08T15:30:00+08:00",
   "firstReportedAt": "2026-12-08T15:30:00+08:00",
-  "collectedAt": "2026-12-08T09:11:36+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-08T09:11:36+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "原文可达但未匹配到标题片段「philiprlanei」",
     "checks": [
       {

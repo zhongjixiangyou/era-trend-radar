@@ -1,7 +1,7 @@
 {
   "id": "ev_0a4ee8a91c4e",
   "dedupeKey": "ev:19bc15011530",
-  "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+  "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
   "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing",
   "facts": [
     "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing"
@@ -9,30 +9,30 @@
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
-  "occurredAt": "2026-12-13T08:13:23+08:00",
-  "firstReportedAt": "2026-12-13T08:13:23+08:00",
-  "collectedAt": "2026-12-13T03:53:31+00:00",
+  "occurredAt": "2026-12-14T03:22:18+08:00",
+  "firstReportedAt": "2026-12-14T03:22:18+08:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
       "publisher": "BBC World",
-      "publishedAt": "2026-12-13T08:13:23+08:00",
+      "publishedAt": "2026-12-14T03:22:18+08:00",
       "type": "primary"
     }
   ],
   "scores": {
     "structural": 18,
     "scope": 16,
-    "signal": 11,
+    "signal": 8,
     "delta": 5,
     "timeliness": 4,
     "crossDomain": 3,
-    "total": 57,
+    "total": 54,
     "rationale": {
       "structural": "全球宏观类事件，按类别基线给分",
       "scope": "影响范围按地区口径（全球）",
-      "signal": "命中 1 个信号词：AI",
+      "signal": "命中 0 个信号词",
       "delta": "命中 0 个变化词",
       "timeliness": "距采集约 30 天",
       "crossDomain": "单一类别为主"
@@ -47,24 +47,18 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-13T03:53:31+00:00",
-    "note": "原文可达，标题片段「familyofslai」在页面中出现",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
+    "note": "原文可达，标题片段「familyofchef」在页面中出现",
     "checks": [
       {
         "kind": "source_text",
         "result": "pass",
-        "evidence": "原文可达，标题片段「familyofslai」在页面中出现"
+        "evidence": "原文可达，标题片段「familyofchef」在页面中出现"
       }
     ]
   },
   "status": "published",
-  "trendLinks": [
-    {
-      "trendId": "tr_ai-power-constraint",
-      "direction": "support",
-      "reason": "关键词命中：AI（规则关联，非人工判定）"
-    }
-  ],
+  "trendLinks": [],
   "revisions": [],
   "forecastRefs": [],
   "retro": {
@@ -72,17 +66,17 @@
   },
   "scoreHistory": [
     {
-      "at": "2026-12-13T08:13:23+08:00",
+      "at": "2026-12-14T03:22:18+08:00",
       "by": "rule/v1",
       "note": "规则评分初值（未人工复核）",
       "scores": {
         "structural": 18,
         "scope": 16,
-        "signal": 11,
+        "signal": 8,
         "delta": 5,
         "timeliness": 4,
         "crossDomain": 3,
-        "total": 57
+        "total": 54
       }
     }
   ],

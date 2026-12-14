@@ -1,7 +1,7 @@
 {
   "id": "ev_e2d50d7d45c9",
   "dedupeKey": "ev:2e24adc6e944",
-  "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+  "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
   "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by",
   "facts": [
     "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by"
@@ -11,11 +11,11 @@
   "region": "全球",
   "occurredAt": "2026-12-13T18:00:00+08:00",
   "firstReportedAt": "2026-12-13T18:00:00+08:00",
-  "collectedAt": "2026-12-13T10:58:30+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-      "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+      "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
       "publisher": "NPR World",
       "publishedAt": "2026-12-13T18:00:00+08:00",
       "type": "primary"
@@ -24,15 +24,15 @@
   "scores": {
     "structural": 18,
     "scope": 16,
-    "signal": 11,
+    "signal": 8,
     "delta": 5,
     "timeliness": 4,
     "crossDomain": 3,
-    "total": 57,
+    "total": 54,
     "rationale": {
       "structural": "全球宏观类事件，按类别基线给分",
       "scope": "影响范围按地区口径（全球）",
-      "signal": "命中 1 个信号词：AI",
+      "signal": "命中 0 个信号词",
       "delta": "命中 0 个变化词",
       "timeliness": "距采集约 30 天",
       "crossDomain": "单一类别为主"
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-13T10:58:30+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "原文可达，标题片段「anunaccuseda」在页面中出现",
     "checks": [
       {
@@ -58,13 +58,7 @@
     ]
   },
   "status": "published",
-  "trendLinks": [
-    {
-      "trendId": "tr_ai-power-constraint",
-      "direction": "support",
-      "reason": "关键词命中：AI（规则关联，非人工判定）"
-    }
-  ],
+  "trendLinks": [],
   "revisions": [],
   "forecastRefs": [],
   "retro": {
@@ -78,11 +72,11 @@
       "scores": {
         "structural": 18,
         "scope": 16,
-        "signal": 11,
+        "signal": 8,
         "delta": 5,
         "timeliness": 4,
         "crossDomain": 3,
-        "total": 57
+        "total": 54
       }
     }
   ],

@@ -9,15 +9,15 @@
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
-  "occurredAt": "2026-12-11T18:00:00+08:00",
-  "firstReportedAt": "2026-12-11T18:00:00+08:00",
-  "collectedAt": "2026-12-11T12:58:53+00:00",
+  "occurredAt": "2026-12-14T02:00:00+08:00",
+  "firstReportedAt": "2026-12-14T02:00:00+08:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "publisher": "MarketWatch",
-      "publishedAt": "2026-12-11T18:00:00+08:00",
+      "publishedAt": "2026-12-14T02:00:00+08:00",
       "type": "primary"
     }
   ],
@@ -47,7 +47,7 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-11T12:58:53+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "取原文失败：HTTPError",
     "checks": [
       {
@@ -66,7 +66,7 @@
   },
   "scoreHistory": [
     {
-      "at": "2026-12-11T18:00:00+08:00",
+      "at": "2026-12-14T02:00:00+08:00",
       "by": "rule/v1",
       "note": "规则评分初值（未人工复核）",
       "scores": {

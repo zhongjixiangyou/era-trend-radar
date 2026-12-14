@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-13T13:00:09+08:00",
   "firstReportedAt": "2026-12-13T13:00:09+08:00",
-  "collectedAt": "2026-12-13T10:58:30+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-13T10:58:30+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "取原文失败：HTTPError",
     "checks": [
       {

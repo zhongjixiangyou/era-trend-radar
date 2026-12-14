@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-03T08:00:00+08:00",
   "firstReportedAt": "2026-12-03T08:00:00+08:00",
-  "collectedAt": "2026-12-08T23:03:44+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.wto.org/english/news_e/news26_e/ffsr_03dec26_577_e.htm",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-08T23:03:44+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "原文可达，标题片段「membersexcha」在页面中出现",
     "checks": [
       {

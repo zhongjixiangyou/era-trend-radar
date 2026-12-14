@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-12T19:33:13+08:00",
   "firstReportedAt": "2026-12-12T19:33:13+08:00",
-  "collectedAt": "2026-12-12T13:07:10+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-12T13:07:10+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "原文可达，标题片段「itsacatastro」在页面中出现",
     "checks": [
       {

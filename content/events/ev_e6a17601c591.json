@@ -1,7 +1,7 @@
 {
   "id": "ev_e6a17601c591",
   "dedupeKey": "ev:e7f750fcfffa",
-  "title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+  "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
   "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major sk",
   "facts": [
     "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major sk"
@@ -9,15 +9,15 @@
   "analysis": "全球宏观口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
   "category": "全球宏观",
   "region": "全球",
-  "occurredAt": "2026-12-12T19:34:42+08:00",
-  "firstReportedAt": "2026-12-12T19:34:42+08:00",
-  "collectedAt": "2026-12-12T13:07:10+00:00",
+  "occurredAt": "2026-12-13T00:03:04+08:00",
+  "firstReportedAt": "2026-12-13T00:03:04+08:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-      "title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+      "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
       "publisher": "New York Times World",
-      "publishedAt": "2026-12-12T19:34:42+08:00",
+      "publishedAt": "2026-12-13T00:03:04+08:00",
       "type": "primary"
     }
   ],
@@ -47,7 +47,7 @@
   "verification": {
     "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-12T13:07:10+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "取原文失败：HTTPError",
     "checks": [
       {
@@ -72,7 +72,7 @@
   },
   "scoreHistory": [
     {
-      "at": "2026-12-12T19:34:42+08:00",
+      "at": "2026-12-13T00:03:04+08:00",
       "by": "rule/v1",
       "note": "规则评分初值（未人工复核）",
       "scores": {

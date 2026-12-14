@@ -1,7 +1,7 @@
 {
   "id": "ev_6db2630c3cef",
   "dedupeKey": "ev:a5f13ae39835",
-  "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+  "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
   "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
   "facts": [
     "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary."
@@ -11,11 +11,11 @@
   "region": "全球",
   "occurredAt": "2026-12-13T08:33:20+08:00",
   "firstReportedAt": "2026-12-13T08:33:20+08:00",
-  "collectedAt": "2026-12-13T03:53:31+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-      "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
       "publisher": "BBC World",
       "publishedAt": "2026-12-13T08:33:20+08:00",
       "type": "primary"
@@ -47,7 +47,7 @@
   "verification": {
     "status": "passed",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-13T03:53:31+00:00",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
     "note": "原文可达，标题片段「itwasnevermy」在页面中出现",
     "checks": [
       {

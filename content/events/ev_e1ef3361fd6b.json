@@ -11,7 +11,7 @@
   "region": "全球",
   "occurredAt": "2026-12-13T03:16:00+08:00",
   "firstReportedAt": "2026-12-13T03:16:00+08:00",
-  "collectedAt": "2026-12-13T03:53:31+00:00",
+  "collectedAt": "2026-12-14T08:31:59+08:00",
   "sources": [
     {
       "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
@@ -45,19 +45,19 @@
   },
   "evidenceGrade": "single_primary",
   "verification": {
-    "status": "passed",
+    "status": "pending",
     "method": "rss+http/title-match",
-    "checkedAt": "2026-12-13T03:53:31+00:00",
-    "note": "原文可达，标题片段「over65youhav」在页面中出现",
+    "checkedAt": "2026-12-14T08:31:59+08:00",
+    "note": "取原文失败：HTTPError",
     "checks": [
       {
         "kind": "source_text",
-        "result": "pass",
-        "evidence": "原文可达，标题片段「over65youhav」在页面中出现"
+        "result": "unknown",
+        "evidence": "取原文失败：HTTPError"
       }
     ]
   },
-  "status": "published",
+  "status": "pending",
   "trendLinks": [
     {
       "trendId": "tr_ai-power-constraint",
