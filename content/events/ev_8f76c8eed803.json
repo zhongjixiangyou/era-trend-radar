@@ -1,0 +1,84 @@
+{
+  "id": "ev_8f76c8eed803",
+  "dedupeKey": "ev:3db735e6f117",
+  "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+  "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+  "facts": [
+    "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected."
+  ],
+  "analysis": "科技与社会口径的单源报道。本条只完成来源可达与标题一致核验，未逐字核对正文，也没有第二来源印证；把它当作线索，不当作定论。",
+  "category": "科技与社会",
+  "region": "全球",
+  "occurredAt": "2026-12-16T14:45:18+08:00",
+  "firstReportedAt": "2026-12-16T14:45:18+08:00",
+  "collectedAt": "2026-12-16T10:41:04+00:00",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-16T14:45:18+08:00",
+      "type": "primary"
+    }
+  ],
+  "scores": {
+    "structural": 12,
+    "scope": 16,
+    "signal": 8,
+    "delta": 5,
+    "timeliness": 4,
+    "crossDomain": 3,
+    "total": 48,
+    "rationale": {
+      "structural": "科技与社会类事件，按类别基线给分",
+      "scope": "影响范围按地区口径（全球）",
+      "signal": "命中 0 个信号词",
+      "delta": "命中 0 个变化词",
+      "timeliness": "距采集约 30 天",
+      "crossDomain": "单一类别为主"
+    },
+    "scorerVersion": "score/v1.1"
+  },
+  "credibility": {
+    "level": "partial",
+    "basis": "媒体自有 RSS 原文，链接可达且标题一致；未逐字核对正文，未获独立来源印证"
+  },
+  "evidenceGrade": "single_primary",
+  "verification": {
+    "status": "passed",
+    "method": "rss+http/title-match",
+    "checkedAt": "2026-12-16T10:41:04+00:00",
+    "note": "原文可达，标题片段「vantalaysoff」在页面中出现",
+    "checks": [
+      {
+        "kind": "source_text",
+        "result": "pass",
+        "evidence": "原文可达，标题片段「vantalaysoff」在页面中出现"
+      }
+    ]
+  },
+  "status": "published",
+  "trendLinks": [],
+  "revisions": [],
+  "forecastRefs": [],
+  "retro": {
+    "isRetro": false
+  },
+  "scoreHistory": [
+    {
+      "at": "2026-12-16T14:45:18+08:00",
+      "by": "rule/v1",
+      "note": "规则评分初值（未人工复核）",
+      "scores": {
+        "structural": 12,
+        "scope": 16,
+        "signal": 8,
+        "delta": 5,
+        "timeliness": 4,
+        "crossDomain": 3,
+        "total": 48
+      }
+    }
+  ],
+  "linkHistory": []
+}
